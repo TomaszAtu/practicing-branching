@@ -1,5 +1,6 @@
 # practicing-branching
 
-Adding feature 1 to my project.
+Made some changes in the main file.
 
-Making even more changes.
+Feature 3 added.
+
